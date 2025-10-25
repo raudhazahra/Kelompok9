@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #001F3F, #007BFF, #00C6FF); /* gradasi biru laut ke biru muda */
+  color: #EAF6FF;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.container {
+  padding: 60px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  max-width: 900px;
+  margin: 60px auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h1 {
+  font-size: 2.6em;
+  margin-bottom: 15px;
+  color: #e3e8e9; 
+  text-shadow: 0 0 10px rgba(0, 198, 255, 0.6);
+}
+
+.desc {
+  font-size: 1.1em;
+  margin-bottom: 40px;
+  color: #DDEEFF;
+}
+
+.anggota {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: linear-gradient(145deg, #004e92, #000428); 
+  border-radius: 20px;
+  padding: 25px;
+  width: 230px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: white;
+}
+.card:hover {
+  transform: scale(1.06);
+  box-shadow: 0 10px 25px rgba(0, 198, 255, 0.5);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border: 3px solid #00BFFF;
+}
+
+h3 {
+  color: #AEE2FF;
+  margin-bottom: 6px;
+}
+
+p {
+  color: #CFE8FF;
+  font-size: 0.95em;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #00B4DB, #0083B0); 
+  color: white;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.6);
+}
+.btn:hover {
+  background: linear-gradient(135deg, #0083B0, #00B4DB);
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.8);
+  transform: translateY(-3px);
+}
+
+
+@media (max-width: 768px) {
+  .anggota {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 80%;
+  }
+}
